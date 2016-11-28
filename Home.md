@@ -4,3 +4,5 @@ Welcome to the xmlpipedb wiki!
 
 [Updating GMBuilder to work GO's OBO XML Files](https://github.com/lmu-bioinformatics/xmlpipedb/wiki/Updating-GMBuilder-to-work-GO's-OBO-XML-Files)
 
+[Using SchemaSpy](https://github.com/lmu-bioinformatics/xmlpipedb/wiki/Using-SchemaSpy)
+

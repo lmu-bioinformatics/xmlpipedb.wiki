@@ -6,7 +6,9 @@ To use SchemaSpy, you need:
 
 3. [Graphviz](http://www.graphviz.org/Download..php)
 
-The command to run to utilize schemaspy is:
+4. The file path to the bin folder inside the Graphviz installation folder must be added to your system's PATH environment variable.
+
+The command to run schemaspy is:
 
 `java -jar <Schemaspy Jar> -t <Table Type> -db <Database Name> -u <User Name> -p <Password> -o <Output Directory> -host <Host: likely localhost> -port <Port: Likely 5432> -dp <JDBC driver location> -s <Schema Name> -hq`
 
